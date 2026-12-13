@@ -1,0 +1,14 @@
+seed: 42
+data:
+  dataset_name: CIFAR10
+  data_dir: ./data
+  batch_size: 64
+  num_workers: 0
+model:
+  name: resnet18
+  num_classes: 10
+train:
+  epochs: 5
+  lr: 0.001
+output:
+  save_dir: ./outputs
